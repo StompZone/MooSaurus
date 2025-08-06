@@ -1,7 +1,7 @@
 {
-  "name": "wick-music-bot",
+  "name": "moosaurus",
   "version": "1.0.0",
-  "description": "🎵 A feature-rich music bot for Discord, built with love by Wick Studio.",
+  "description": "🎵 A feature-rich music bot for Discord",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -18,19 +18,19 @@
     "music-player"
   ],
   "author": {
-    "name": "Wick Studio",
-    "email": "info@wick-studio.com",
-    "url": "https://discord.gg/wicks"
+    "name": "moo9xi",
+    "email": "129697258+moosaurus@users.noreply.github.com",
+    "url": "https://discord.stomp.zone"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/wickstudio/discord-music-bot.git"
+    "url": "https://github.com/stompzone/moosaurus.git"
   },
   "bugs": {
-    "url": "https://github.com/wickstudio/discord-music-bot/issues"
+    "url": "https://github.com/stompzone/moosaurus/issues"
   },
-  "homepage": "https://github.com/wickstudio/discord-music-bot#readme",
+  "homepage": "https://github.com/stompzone/moosaurus#readme",
   "dependencies": {
     "@discordjs/opus": "^0.9.0",
     "@distube/soundcloud": "^2.0.4",

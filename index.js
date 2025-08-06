@@ -68,15 +68,31 @@ const Localization = require("./src/utils/localization");
             }
         }
 
-        client.distube = new DisTube(client, {
-            emitNewSongOnly: true,
-            emitAddSongWhenCreatingQueue: false,
-            plugins: [
-                new SoundCloudPlugin(),
-                new YtDlpPlugin(),
-            ],
-            emitAddListWhenCreatingQueue: false,
-        });
+// ---------------------------------------------
+/**
+ * Adds support for passing cookies.txt to yt-dlp
+ *
+ * @author DJ Stomp <85457381+DJStompZone@users.noreply.github.com>
+ * @license MIT
+ * @see https://github.com/StompZone/MooSaurus
+ * @since 2025-08-06
+ */
+client.distube = new DisTube(client, {
+    emitNewSongOnly: true,
+    emitAddSongWhenCreatingQueue: false,
+    plugins: [
+        new SoundCloudPlugin(),
+        new YtDlpPlugin({
+            update: false,
+            ytdlOptions: {
+                customArgs: ['--cookies', 'cookies.txt']
+            }
+        }),
+    ],
+    emitAddListWhenCreatingQueue: false,
+});
+
+// ---------------------------------------------
 
         client.distube
             .on("playSong", async (queue, song) => {
